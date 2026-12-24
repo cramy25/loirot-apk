@@ -1,7 +1,7 @@
 {
-  "code": 5,
-  "name": "1.4",
-  "notes": "Corrige des notes affichées sans avoir été saisies.",
-  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.4.apk",
-  "sha256": "9ca232069bd4c0ffeb44dd88879e733f7718ea3cebe839489d4f175c7881ab95"
+  "code": 6,
+  "name": "1.5",
+  "notes": "Allaitement : les trois choix sur une seule ligne.",
+  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.5.apk",
+  "sha256": "654a1e07d55ea36d182fecd792f40f1903ed2214400b08dde9b2a18ef9960d86"
 }
