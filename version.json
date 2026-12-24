@@ -1,9 +1,9 @@
 {
-  "code": 13,
-  "name": "1.12",
-  "notes": "Santé : température, médicaments donnés et depuis quand, vaccins, et rendez-vous avec un rappel la veille.",
-  "notes_en": "Health: temperature, medicines given and how long ago, vaccines, and appointments with a reminder the day before.",
-  "notes_pl": "Zdrowie: temperatura, podane leki i kiedy, szczepienia oraz wizyty z przypomnieniem dzień wcześniej.",
-  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.12.apk",
-  "sha256": "f018a38d8bd95867b5b292d2b33a615debf39470cbddf3a7e0521eda41eb75a1"
+  "code": 14,
+  "name": "1.13",
+  "notes": "Mode nuit : écran presque noir et gros boutons sous le pouce. Il s'ouvre seul la nuit, ou avec la lune en haut.",
+  "notes_en": "Night mode: a nearly black screen with big buttons under your thumb. It opens by itself at night, or with the moon at the top.",
+  "notes_pl": "Tryb nocny: prawie czarny ekran i duże przyciski pod kciukiem. Otwiera się sam w nocy lub przyciskiem z księżycem.",
+  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.13.apk",
+  "sha256": "22aa4f696483826eee02f2b79e5f44daf88e0f69a4593f6959d8fdd8093f584d"
 }
