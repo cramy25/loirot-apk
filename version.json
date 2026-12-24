@@ -1,9 +1,9 @@
 {
-  "code": 11,
-  "name": "1.10",
-  "notes": "Sauvegarde protégée par un mot de passe, et restauration sur un nouveau téléphone, sans perdre les notes déjà prises.",
-  "notes_en": "Password-protected backup, and restore on a new phone without losing the notes already there.",
-  "notes_pl": "Kopia zapasowa chroniona hasłem i przywracanie na nowym telefonie, bez utraty istniejących notatek.",
-  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.10.apk",
-  "sha256": "32c2404399c5b8554ced9767722077005eb7b6031296bc568dc9b74e9115fd4a"
+  "code": 12,
+  "name": "1.11",
+  "notes": "Poids, taille et tour de tête, avec les courbes de l'OMS. Un bilan en PDF pour le pédiatre, dans Tendances.",
+  "notes_en": "Weight, length and head circumference, with the WHO curves. A PDF summary for the doctor, in Trends.",
+  "notes_pl": "Waga, długość i obwód głowy, z siatkami WHO. Podsumowanie PDF dla pediatry, w zakładce Trendy.",
+  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.11.apk",
+  "sha256": "314c20d989dd36fed55dc3ee33a817edb50a571274797ddf404cc554d86ca845"
 }
