@@ -1,7 +1,7 @@
 {
-  "code": 7,
-  "name": "1.6",
-  "notes": "Allaitement : Gauche, Droit ou Les deux.",
-  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.6.apk",
-  "sha256": "8751f9496d64e045ca36f7180583b2cac560344768a7487c9e83e855475501ff"
+  "code": 8,
+  "name": "1.7",
+  "notes": "Note le réveil depuis l'écran verrouillé.",
+  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.7.apk",
+  "sha256": "4c941e9d81bb7070578eb3fbc4f16cb79d590ebc730c7486bd524034fa1a974f"
 }
