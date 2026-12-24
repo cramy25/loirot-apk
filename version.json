@@ -1,7 +1,9 @@
 {
-  "code": 8,
-  "name": "1.7",
-  "notes": "Note le réveil depuis l'écran verrouillé.",
-  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.7.apk",
-  "sha256": "4c941e9d81bb7070578eb3fbc4f16cb79d590ebc730c7486bd524034fa1a974f"
+  "code": 9,
+  "name": "1.8",
+  "notes": "Loirot en français, anglais et polonais.",
+  "notes_en": "Loirot in French, English and Polish.",
+  "notes_pl": "Loirot po francusku, angielsku i polsku.",
+  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.8.apk",
+  "sha256": "b650f9796023e4e014f03dde03a02b7effc184c2560236d3743272dd6b982d0e"
 }
