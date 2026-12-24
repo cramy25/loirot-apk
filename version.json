@@ -1,7 +1,7 @@
 {
-  "code": 6,
-  "name": "1.5",
-  "notes": "Allaitement : les trois choix sur une seule ligne.",
-  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.5.apk",
-  "sha256": "654a1e07d55ea36d182fecd792f40f1903ed2214400b08dde9b2a18ef9960d86"
+  "code": 7,
+  "name": "1.6",
+  "notes": "Allaitement : Gauche, Droit ou Les deux.",
+  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.6.apk",
+  "sha256": "8751f9496d64e045ca36f7180583b2cac560344768a7487c9e83e855475501ff"
 }
