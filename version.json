@@ -1,9 +1,9 @@
 {
-  "code": 9,
-  "name": "1.8",
-  "notes": "Loirot en français, anglais et polonais.",
-  "notes_en": "Loirot in French, English and Polish.",
-  "notes_pl": "Loirot po francusku, angielsku i polsku.",
-  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.8.apk",
-  "sha256": "b650f9796023e4e014f03dde03a02b7effc184c2560236d3743272dd6b982d0e"
+  "code": 10,
+  "name": "1.9",
+  "notes": "Les notes de l'autre parent arrivent tout de suite, même app fermée. Le widget a trois boutons : Dodo, Tétée et Couche. La tétée en cours s'affiche sur l'écran verrouillé.",
+  "notes_en": "The other parent's notes arrive at once, even with the app closed. The widget has three buttons: Sleep, Feed and Nappy. A feed in progress shows on the lock screen.",
+  "notes_pl": "Notatki drugiego rodzica docierają od razu, nawet przy zamkniętej aplikacji. Widżet ma trzy przyciski: Sen, Karmienie i Pieluszka. Trwające karmienie widać na ekranie blokady.",
+  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.9.apk",
+  "sha256": "61d24c8087e7f4a26fb0775cee7b331ec538254059ad7df695fe535c9ed96062"
 }
