@@ -1,7 +1,7 @@
 {
-  "code": 4,
-  "name": "1.3",
-  "notes": "Partage à deux : chacun note sur son téléphone.",
-  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.3.apk",
-  "sha256": "484026b5a5d04b14607870e5df6c77bc7d3b2027a060a4887513dbbdd1510d11"
+  "code": 5,
+  "name": "1.4",
+  "notes": "Corrige des notes affichées sans avoir été saisies.",
+  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.4.apk",
+  "sha256": "9ca232069bd4c0ffeb44dd88879e733f7718ea3cebe839489d4f175c7881ab95"
 }
