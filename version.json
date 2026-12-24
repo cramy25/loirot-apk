@@ -1,9 +1,9 @@
 {
-  "code": 10,
-  "name": "1.9",
-  "notes": "Les notes de l'autre parent arrivent tout de suite, même app fermée. Le widget a trois boutons : Dodo, Tétée et Couche. La tétée en cours s'affiche sur l'écran verrouillé.",
-  "notes_en": "The other parent's notes arrive at once, even with the app closed. The widget has three buttons: Sleep, Feed and Nappy. A feed in progress shows on the lock screen.",
-  "notes_pl": "Notatki drugiego rodzica docierają od razu, nawet przy zamkniętej aplikacji. Widżet ma trzy przyciski: Sen, Karmienie i Pieluszka. Trwające karmienie widać na ekranie blokady.",
-  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.9.apk",
-  "sha256": "61d24c8087e7f4a26fb0775cee7b331ec538254059ad7df695fe535c9ed96062"
+  "code": 11,
+  "name": "1.10",
+  "notes": "Sauvegarde protégée par un mot de passe, et restauration sur un nouveau téléphone, sans perdre les notes déjà prises.",
+  "notes_en": "Password-protected backup, and restore on a new phone without losing the notes already there.",
+  "notes_pl": "Kopia zapasowa chroniona hasłem i przywracanie na nowym telefonie, bez utraty istniejących notatek.",
+  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.10.apk",
+  "sha256": "32c2404399c5b8554ced9767722077005eb7b6031296bc568dc9b74e9115fd4a"
 }
