@@ -1,9 +1,9 @@
 {
-  "code": 14,
-  "name": "1.13",
-  "notes": "Mode nuit : écran presque noir et gros boutons sous le pouce. Il s'ouvre seul la nuit, ou avec la lune en haut.",
-  "notes_en": "Night mode: a nearly black screen with big buttons under your thumb. It opens by itself at night, or with the moon at the top.",
-  "notes_pl": "Tryb nocny: prawie czarny ekran i duże przyciski pod kciukiem. Otwiera się sam w nocy lub przyciskiem z księżycem.",
-  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.13.apk",
-  "sha256": "22aa4f696483826eee02f2b79e5f44daf88e0f69a4593f6959d8fdd8093f584d"
+  "code": 15,
+  "name": "1.14",
+  "notes": "La notification de synchro est plus claire : « Synchro avec l'autre parent active ».",
+  "notes_en": "The sync notification is clearer: “Sync with the other parent is on”.",
+  "notes_pl": "Powiadomienie o synchronizacji jest jaśniejsze: „Synchronizacja z drugim rodzicem jest włączona”.",
+  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.14.apk",
+  "sha256": "426a9226371ae1d5d2b9a177703791d06758a85ffac0baec2c4089c428bb16af"
 }
