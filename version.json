@@ -1,9 +1,9 @@
 {
-  "code": 15,
-  "name": "1.14",
-  "notes": "La notification de synchro est plus claire : « Synchro avec l'autre parent active ».",
-  "notes_en": "The sync notification is clearer: “Sync with the other parent is on”.",
-  "notes_pl": "Powiadomienie o synchronizacji jest jaśniejsze: „Synchronizacja z drugim rodzicem jest włączona”.",
-  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.14.apk",
-  "sha256": "426a9226371ae1d5d2b9a177703791d06758a85ffac0baec2c4089c428bb16af"
+  "code": 16,
+  "name": "1.15",
+  "notes": "Journal : une horloge de 24 h, à toucher pour ajouter ou corriger. Deux dodos qui se chevauchent se corrigent tout de suite. Guides : ce qui change à chaque âge et quoi essayer.",
+  "notes_en": "Journal: a 24-hour clock, tap it to add or correct. Overlapping sleeps can be fixed on the spot. Guides: what changes at each age and what to try.",
+  "notes_pl": "Dziennik: zegar 24-godzinny, dotknij, aby dodać lub poprawić. Nakładające się sny poprawisz od razu. Porady: co się zmienia w każdym wieku i czego spróbować.",
+  "url": "https://raw.githubusercontent.com/cramy25/loirot-apk/main/Loirot-1.15.apk",
+  "sha256": "9fc589b7000a7a64e916a025285c16b97beb928d685688eb1f6a84ba9edd847a"
 }
